@@ -1,5 +1,3 @@
-# create .gitignore (overwrites if exists)
-cat > .gitignore << 'EOF'
 node_modules/
 .DS_Store
 .env
@@ -9,4 +7,3 @@ build/
 .idea/
 npm-debug.log*
 yarn-error.log*
-EOF
