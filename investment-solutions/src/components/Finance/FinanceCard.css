@@ -1,0 +1,54 @@
+.financial-services {
+    background-color: #f8f9fa;
+    padding: 60px 20px;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+}
+
+.section-title {
+    font-size: 32px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.service-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    padding-bottom: 20px;
+    overflow: hidden;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+.service-image {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.service-title {
+    color: #d35400;
+    font-size: 18px;
+    margin: 20px 0 10px;
+}
+
+.service-desc {
+    color: #555;
+    font-size: 14px;
+    padding: 0 15px;
+    line-height: 1.6;
+}
