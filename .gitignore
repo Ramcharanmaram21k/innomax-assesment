@@ -1,0 +1,12 @@
+# create .gitignore (overwrites if exists)
+cat > .gitignore << 'EOF'
+node_modules/
+.DS_Store
+.env
+dist/
+build/
+.vscode/
+.idea/
+npm-debug.log*
+yarn-error.log*
+EOF
